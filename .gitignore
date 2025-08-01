@@ -58,3 +58,41 @@ client/.cache/
 /server/src/data/*.db        # If you put your db file in server/data/
 /server/prisma/migrations/ # Usually best to ignore generated migration files (keep schema.prisma only)
 /server/src/generated/prisma
+
+# ================================================
+# Python Project in 'data-pipeline' Directory
+# Ignore Python environment variables file
+# ================================================
+
+# Virtual Environment inside 'data-pipeline'
+/data-pipeline/venv/
+/data-pipeline/.venv/
+/data-pipeline/env/
+/data-pipeline/activate
+/data-pipeline/bin/
+/data-pipeline/include/
+/data-pipeline/lib/
+/data-pipeline/lib64/
+/data-pipeline/Scripts/
+
+# Python cache inside 'data-pipeline'
+# The ** matches any subdirectory within data-pipeline
+/data-pipeline/**/__pycache__/
+
+# Environment variables inside 'data-pipeline'
+/data-pipeline/.env*
+
+# Build and distribution artifacts from 'data-pipeline'
+/data-pipeline/build/
+/data-pipeline/dist/
+/data-pipeline/*.egg-info/
+
+
+# ================================================
+# General Patterns (No Change Needed)
+# ================================================
+
+# These file types can be anywhere, so the pattern is global
+*.pyc
+*.pyo
+*.pyd
